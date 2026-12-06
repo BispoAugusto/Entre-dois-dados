@@ -1,0 +1,30 @@
+.dh-roller,.gm-editor {display:grid;gap:.8rem}
+.dh-roller h2,.gm-panel h3,.gm-item h4 {margin:0}
+.dh-roller label,.gm-editor label {display:grid;gap:.28rem}
+.dh-roller input:not([type=radio]),.dh-roller select,.gm-editor input,.gm-editor textarea {width:100%;min-width:0;box-sizing:border-box;padding:.55rem .7rem;font:inherit}
+.dh-roller fieldset {min-width:0;margin:0;padding:0;border:0}
+.dh-roller legend {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+.dh-roller .roll-switch,.duality-pair,.dice-quick,.gm-actions {display:flex;gap:.45rem;flex-wrap:wrap}
+.dh-roller .roll-switch label {display:flex;align-items:center;gap:.3rem;cursor:pointer}
+.duality-pair {margin-bottom:.6rem}
+.duality-pair span {flex:1;background:#f4e3bb;color:#4e3711;border-radius:.5rem;padding:.5rem .7rem;display:flex;justify-content:space-between}
+.duality-pair span+span {background:#e4dcf1;color:#442f5c}
+.dh-roller [hidden] {display:none!important}
+.dh-roller [data-dual]:not([hidden]) {display:grid;gap:.6rem}
+.roll-grid,.dh-gm {display:grid;gap:.8rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.dice-quick {margin-top:.5rem}
+.dice-quick button {padding:.3rem .5rem}
+.dh-roller output:empty {display:none}
+.gm-panel {padding:1rem;border:1px solid color-mix(in srgb,currentColor 20%,transparent);border-radius:.75rem;display:grid;align-content:start;gap:.8rem}
+.gm-panel p {margin:0;white-space:pre-wrap;overflow-wrap:anywhere}
+.gm-panel details summary {cursor:pointer}
+.gm-editor {padding-top:.7rem}
+.gm-editor textarea {min-height:6rem;resize:vertical}
+.gm-meter,.gm-party {display:flex;align-items:center;gap:.45rem;flex-wrap:wrap}
+.gm-meter span,.gm-party strong {margin-right:auto}
+.gm-party small {flex-basis:100%;line-height:1.5}
+.gm-meter button {padding:.2rem .65rem;min-width:2rem}
+.gm-item {border-top:1px solid color-mix(in srgb,currentColor 18%,transparent);padding-top:.7rem;display:grid;gap:.5rem}
+.gm-item progress {width:100%;accent-color:#618068}
+.gm-remove {font-size:.85rem}
+@media (max-width:680px){.dh-gm {grid-template-columns:1fr}}
